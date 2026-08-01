@@ -1,40 +1,316 @@
-# Prodigy InfoTech Data Science Internship Task 1:
-<br>
-<img src="https://github.com/kindo-tk/PRODIGY_DS_01/blob/main/ds1.png"   >
+# 🧠 Machine Learning Classification Models
 
-Welcome to my submission for Task 1 of the Data Science Internship at `Prodigy Infotech`. In this task, I have performed Exploratory Data Analysis (EDA) on a dataset provided, focusing on creating a visualization to represent the distribution of a categorical or continuous variable.
+## 📌 Project Overview
 
-## Dataset
+This project demonstrates the implementation and comparison of multiple Machine Learning Classification algorithms on a real-world dataset. The objective is to preprocess the data, train different classification models, evaluate their performance, and identify the best-performing model.
 
-The dataset used for this task is <a href="https://github.com/kindo-tk/PRODIGY_DS_01/blob/main/worldpopulationdata.csv">world_population_dataset</a>. This dataset contains records of population from the year 2001 to 2022. 
+---
 
-## Tools and Libraries used
-- Jupyter notebook
+## 🎯 Objectives
+
+- Perform Exploratory Data Analysis (EDA)
+- Clean and preprocess the dataset
+- Handle missing values
+- Encode categorical features
+- Scale numerical features
+- Train multiple classification algorithms
+- Evaluate model performance using various metrics
+- Compare model accuracies
+
+---
+
+## 📂 Dataset
+
+**Dataset Name:** Framingham Heart Disease Dataset
+
+**Description:**
+The dataset contains patient health information used to predict the likelihood of developing coronary heart disease (CHD).
+
+### Features
+
+- Gender
+- Age
+- Education
+- Current Smoker
+- Cigarettes Per Day
+- Blood Pressure Medication
+- Stroke
+- Hypertension
+- Diabetes
+- Total Cholesterol
+- Systolic Blood Pressure
+- Diastolic Blood Pressure
+- BMI
+- Heart Rate
+- Glucose Level
+
+**Target Variable**
+
+- TenYearCHD
+  - 0 → No Heart Disease
+  - 1 → Heart Disease
+
+---
+
+## 🛠️ Technologies Used
+
+- Python
+- Jupyter Notebook
+- NumPy
 - Pandas
-- Numpy
-- Matplotlip & Seaborn for visualization
+- Matplotlib
+- Seaborn
+- Scikit-learn
 
+---
 
+## 📊 Exploratory Data Analysis (EDA)
 
-## Exploratory Data Analysis (EDA)
+The following analyses were performed:
 
-During the EDA process, I performed the following steps:
+- Dataset overview
+- Shape of dataset
+- Data types
+- Missing value analysis
+- Statistical summary
+- Correlation matrix
+- Class distribution
+- Histograms
+- Boxplots
+- Pair plots
+- Heatmap
 
-1. **Data Cleaning**: Checked for missing values, duplicates, and outliers in the dataset and handled them accordingly.
+---
 
-2. **Visualization**: Created a bar chart, stacked chart to visualize the distribution of a categorical or continuous variable. 
+## ⚙️ Data Preprocessing
 
+The following preprocessing steps were applied:
 
+- Missing value handling
+- Duplicate removal
+- Feature selection
+- Label Encoding
+- Feature Scaling
+- Train-Test Split
 
-## Conclusion
+---
 
-In conclusion, this EDA process provided valuable insights into the distribution of the selected variable in the dataset. This analysis lays the foundation for further exploration and modeling tasks in the data science workflow.
+# 🤖 Classification Models Implemented
 
-Thank you for reviewing my submission!
+## 1. Logistic Regression
 
-## 📬 Contact
+Used as a baseline binary classification model.
 
-For any inquiries or feedback regarding this project, please contact:
+### Advantages
 
-- <a>[Shantanu Pandey ](https://www.linkedin.com/in/shantanu-pandey22/)(LinkedIn)</a>
-- Email: shantanupandey223@gmail.com
+- Simple
+- Fast
+- Interpretable
+
+---
+
+## 2. K-Nearest Neighbors (KNN)
+
+Predicts class based on nearest neighboring samples.
+
+### Advantages
+
+- Easy to understand
+- No training phase
+
+---
+
+## 3. Decision Tree Classifier
+
+Builds a tree structure using decision rules.
+
+### Advantages
+
+- Easy visualization
+- Handles non-linear data
+
+---
+
+## 4. Random Forest Classifier
+
+Ensemble of multiple Decision Trees.
+
+### Advantages
+
+- High accuracy
+- Reduces overfitting
+
+---
+
+## 5. Support Vector Machine (SVM)
+
+Finds the optimal hyperplane separating classes.
+
+### Advantages
+
+- Effective for high-dimensional datasets
+- Works well with small datasets
+
+---
+
+## 6. Naive Bayes
+
+Probabilistic classifier based on Bayes' Theorem.
+
+### Advantages
+
+- Very fast
+- Performs well on many datasets
+
+---
+
+## 7. Gradient Boosting Classifier
+
+Boosting algorithm that improves weak learners sequentially.
+
+### Advantages
+
+- High predictive performance
+- Handles complex datasets
+
+---
+
+## 8. AdaBoost Classifier
+
+Boosting algorithm that combines multiple weak learners.
+
+---
+
+## 9. XGBoost (Optional)
+
+Advanced gradient boosting algorithm with excellent performance.
+
+---
+
+# 📈 Model Evaluation Metrics
+
+The following metrics were used:
+
+- Accuracy
+- Precision
+- Recall
+- F1 Score
+- Confusion Matrix
+- ROC Curve
+- AUC Score
+
+---
+
+## 📊 Workflow
+
+Dataset
+
+↓
+
+EDA
+
+↓
+
+Data Cleaning
+
+↓
+
+Feature Engineering
+
+↓
+
+Feature Scaling
+
+↓
+
+Train-Test Split
+
+↓
+
+Model Training
+
+↓
+
+Prediction
+
+↓
+
+Evaluation
+
+↓
+
+Model Comparison
+
+---
+
+## 📁 Project Structure
+
+```
+Machine-Learning-Classification/
+│
+├── dataset/
+│   └── framingham.csv
+│
+├── notebooks/
+│   └── Classification_Models.ipynb
+│
+├── models/
+│
+├── images/
+│
+├── requirements.txt
+│
+├── README.md
+│
+└── LICENSE
+```
+
+---
+
+## ▶️ Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/yourusername/Machine-Learning-Classification.git
+```
+
+Move into the project
+
+```bash
+cd Machine-Learning-Classification
+```
+
+Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+Run Jupyter Notebook
+
+```bash
+jupyter notebook
+```
+
+---
+
+## 📦 Required Libraries
+
+```text
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+jupyter
+```
+
+---
+
+## 📌 Results
+
+Different classification algorithms were compared based on evaluation metrics.
+
+The best-performing model achieved the highest accuracy while maintaining good precision, recall, and F
+```
